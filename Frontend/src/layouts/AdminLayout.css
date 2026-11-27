@@ -1,0 +1,143 @@
+
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f4f6f9;
+}
+
+/* MENU LATERAL */
+
+.admin-sidebar {
+    width: 240px;
+    min-width: 240px;
+    background-color: #1e293b;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 15px;
+}
+
+.admin-logo {
+    padding: 10px;
+    margin-bottom: 35px;
+}
+
+.admin-logo h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.admin-logo span {
+    display: block;
+    margin-top: 6px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* NAVEGACION */
+
+.admin-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.admin-nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.admin-nav a:hover {
+    background-color: #334155;
+    color: white;
+}
+
+.admin-nav a.active {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* CERRAR SESION */
+
+.admin-logout {
+    margin-top: auto;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #dc2626;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.admin-logout:hover {
+    background-color: #b91c1c;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+.admin-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-header {
+    min-height: 70px;
+    padding: 15px 30px;
+    background-color: white;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.admin-header h3 {
+    margin: 0;
+}
+
+.admin-user {
+    color: #475569;
+    font-size: 14px;
+}
+
+.admin-content {
+    padding: 30px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .admin-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .admin-logout {
+        margin-top: 20px;
+    }
+
+    .admin-header {
+        padding: 15px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .admin-content {
+        padding: 15px;
+    }
+}
+

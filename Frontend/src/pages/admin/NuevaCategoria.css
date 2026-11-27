@@ -1,0 +1,161 @@
+
+/* ==========================================
+   CONTENEDOR PRINCIPAL
+========================================== */
+
+.nueva-categoria {
+    padding: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   ENCABEZADO
+========================================== */
+
+.nueva-categoria-encabezado {
+    margin-bottom: 30px;
+}
+
+.nueva-categoria-encabezado h1 {
+    color: #212529;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.nueva-categoria-encabezado p {
+    color: #6c757d;
+    font-size: 15px;
+}
+
+/* ==========================================
+   FORMULARIO
+========================================== */
+
+.formulario-categoria {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 850px;
+    margin: 0 auto;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* ==========================================
+   CAMPOS
+========================================== */
+
+.campo-categoria {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.campo-categoria label {
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 8px;
+}
+
+.campo-categoria input,
+.campo-categoria textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.campo-categoria input:focus,
+.campo-categoria textarea:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.12);
+}
+
+.campo-categoria textarea {
+    resize: vertical;
+}
+
+/* ==========================================
+   MENSAJE DE ERROR
+========================================== */
+
+.error-categoria {
+    background-color: #f8d7da;
+    color: #842029;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.acciones-categoria {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.btn-cancelar-categoria,
+.btn-guardar-categoria {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-cancelar-categoria {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-cancelar-categoria:hover {
+    background-color: #5c636a;
+}
+
+.btn-guardar-categoria {
+    background-color: #198754;
+    color: white;
+}
+
+.btn-guardar-categoria:hover {
+    background-color: #157347;
+}
+
+.btn-guardar-categoria:disabled {
+    background-color: #8caa9b;
+    cursor: not-allowed;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 650px) {
+
+    .nueva-categoria {
+        padding: 15px;
+    }
+
+    .formulario-categoria {
+        padding: 20px;
+    }
+
+    .acciones-categoria {
+        flex-direction: column;
+    }
+
+    .acciones-categoria button {
+        width: 100%;
+    }
+
+}

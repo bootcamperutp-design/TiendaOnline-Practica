@@ -1,0 +1,147 @@
+/* CONTENEDOR PRINCIPAL */
+.mis-datos {
+    width: 100%;
+}
+
+/* ENCABEZADO */
+.mis-datos-encabezado {
+    background-color: #eaf3ff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.mis-datos-encabezado h1 {
+    color: #1e3a5f;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.mis-datos-encabezado p {
+    color: #526579;
+    font-size: 15px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* FORMULARIO */
+.mis-datos-formulario {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    max-width: 650px;
+    margin: 0 auto;
+
+}
+
+.mis-datos-campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.mis-datos-campo label {
+    color: #334155;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.mis-datos-campo input {
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    color: #1e293b;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.mis-datos-campo input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* BOTÓN */
+.mis-datos-formulario button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.mis-datos-formulario button:hover {
+    background-color: #1d4ed8;
+}
+
+.mis-datos-formulario button:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* MENSAJES */
+.mis-datos-mensaje {
+    color: #15803d;
+    background-color: #dcfce7;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.mis-datos-error {
+    color: #b91c1c;
+    background-color: #fee2e2;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .mis-datos-encabezado {
+        padding: 20px;
+    }
+
+    .mis-datos-encabezado h1 {
+        font-size: 22px;
+    }
+
+    .mis-datos-formulario {
+        padding: 20px;
+    }
+
+    .mis-datos-formulario button {
+        width: 100%;
+    }
+}
+
+/* ENLACE VOLVER */
+
+#contenedor-boton {
+    text-align: center;
+    margin: 45px 15px 45px 0px;
+}
+
+.mis-datos-volver {
+      
+    background-color: #2563eb;
+    color: #ffffff;
+   
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: background-color 0.3s;
+}

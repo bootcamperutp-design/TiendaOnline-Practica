@@ -1,0 +1,140 @@
+
+
+.mi-cuenta {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* BIENVENIDA */
+
+.mi-cuenta-bienvenida {
+    background-color: #2563eb;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.mi-cuenta-bienvenida h1 {
+    margin: 0 0 10px;
+    font-size: 28px;
+}
+
+.mi-cuenta-bienvenida p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* SECCIONES */
+
+.mi-cuenta-seccion {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.mi-cuenta-seccion h2 {
+    margin: 0 0 20px;
+    font-size: 20px;
+    color: #1e293b;
+}
+
+/* DATOS */
+
+.mi-cuenta-datos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.mi-cuenta-dato {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mi-cuenta-dato span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.mi-cuenta-dato strong {
+    color: #1e293b;
+    font-size: 15px;
+}
+
+.mi-cuenta-enlace {
+    display: inline-block;
+    margin-top: 25px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ACCESOS RAPIDOS */
+
+.mi-cuenta-accesos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.mi-cuenta-card {
+    display: block;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #1e293b;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.mi-cuenta-card:hover {
+    border-color: #2563eb;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.mi-cuenta-card h3 {
+    margin: 0 0 10px;
+}
+
+.mi-cuenta-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.mi-cuenta-card span {
+    display: inline-block;
+    margin-top: 10px;
+    color: #2563eb;
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .mi-cuenta-datos {
+        grid-template-columns: 1fr;
+    }
+
+    .mi-cuenta-accesos {
+        grid-template-columns: 1fr;
+    }
+
+    .mi-cuenta-bienvenida {
+        padding: 22px;
+    }
+
+    .mi-cuenta-bienvenida h1 {
+        font-size: 23px;
+    }
+
+    .mi-cuenta-seccion {
+        padding: 20px;
+    }
+}
+
+

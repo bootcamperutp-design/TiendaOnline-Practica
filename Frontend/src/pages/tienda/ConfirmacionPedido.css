@@ -1,0 +1,129 @@
+/* CONTENEDOR PRINCIPAL */
+
+.confirmacion-pedido {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+}
+
+/* ENCABEZADO */
+
+.confirmacion-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background-color: #198754;
+    color: white;
+    border-radius: 50%;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.confirmacion-pedido > h1 {
+    text-align: center;
+    color: #198754;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.confirmacion-mensaje {
+    text-align: center;
+    color: #6c757d;
+    margin-bottom: 30px;
+}
+
+/* SECCIONES */
+
+.confirmacion-datos {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+}
+
+.confirmacion-datos h2 {
+    color: #343a40;
+    font-size: 20px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.confirmacion-datos p {
+    color: #495057;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+/* PRODUCTOS */
+
+.confirmacion-datos article {
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #0d6efd;
+    border-radius: 6px;
+}
+
+/* TOTAL */
+
+.confirmacion-datos .confirmacion-total {
+    text-align: right;
+    color: #198754;
+    font-size: 24px;
+    margin-top: 25px;
+    border: none;
+}
+
+/* BOTÓN */
+
+.confirmacion-boton {
+    display: block;
+    width: fit-content;
+    margin: 25px auto 0;
+    padding: 14px 25px;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    border-radius: 7px;
+    transition: background-color 0.3s ease;
+}
+
+.confirmacion-boton:hover {
+    background-color: #0b5ed7;
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 600px) {
+    .confirmacion-pedido {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .confirmacion-pedido > h1 {
+        font-size: 23px;
+    }
+
+    .confirmacion-datos {
+        padding: 18px;
+    }
+
+    .confirmacion-datos .confirmacion-total {
+        font-size: 20px;
+    }
+
+    .confirmacion-boton {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+

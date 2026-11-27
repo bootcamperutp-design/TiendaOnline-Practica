@@ -1,0 +1,221 @@
+
+/* ==========================================
+   CONTENEDOR PRINCIPAL
+========================================== */
+
+.editar-producto {
+    padding: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   ENCABEZADO
+========================================== */
+
+.editar-producto-encabezado {
+    margin-bottom: 30px;
+}
+
+.editar-producto-encabezado h1 {
+    color: #212529;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.editar-producto-encabezado p {
+    color: #6c757d;
+    font-size: 15px;
+}
+
+/* ==========================================
+   FORMULARIO
+========================================== */
+
+.formulario-editar-producto {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 850px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* ==========================================
+   CAMPOS
+========================================== */
+
+.formulario-editar-producto .campo-producto {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.formulario-editar-producto .campo-producto label {
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 8px;
+}
+
+.formulario-editar-producto input,
+.formulario-editar-producto textarea,
+.formulario-editar-producto select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.formulario-editar-producto input:focus,
+.formulario-editar-producto textarea:focus,
+.formulario-editar-producto select:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.12);
+}
+
+/* ==========================================
+   PRECIO Y STOCK
+========================================== */
+
+.formulario-producto-fila {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* ==========================================
+   IMAGEN
+========================================== */
+
+.formulario-editar-producto input[type="file"] {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.formulario-editar-producto small {
+    color: #6c757d;
+    margin-top: 8px;
+}
+
+/* ==========================================
+   MENSAJE DE ERROR
+========================================== */
+
+.formulario-editar-producto .mensaje-error {
+    background-color: #f8d7da;
+    color: #842029;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.acciones-producto {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.btn-cancelar,
+.btn-guardar {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-cancelar {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-cancelar:hover {
+    background-color: #5c636a;
+}
+
+.btn-guardar {
+    background-color: #198754;
+    color: white;
+}
+
+.btn-guardar:hover {
+    background-color: #157347;
+}
+
+.btn-guardar:disabled {
+    background-color: #8caa9b;
+    cursor: not-allowed;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 650px) {
+
+    .editar-producto {
+        padding: 15px;
+    }
+
+    .formulario-editar-producto {
+        padding: 20px;
+    }
+
+    .formulario-producto-fila {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .acciones-producto {
+        flex-direction: column;
+    }
+
+    .acciones-producto button {
+        width: 100%;
+    }
+
+}
+
+
+/* ==========================================
+   IMAGEN ACTUAL
+========================================== */
+
+.imagen-producto-actual {
+    width: 180px;
+    height: 160px;
+    object-fit: contain;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+/* BOTÓN VOLVER */
+
+.btn-volver-productos {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-volver-productos:hover {
+    background-color: #0b5ed7;
+}

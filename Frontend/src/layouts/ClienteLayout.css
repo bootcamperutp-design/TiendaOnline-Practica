@@ -1,0 +1,143 @@
+
+.cliente-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f4f6f9;
+}
+
+/* MENU LATERAL */
+
+.cliente-sidebar {
+    width: 240px;
+    min-width: 240px;
+    background-color: #1e293b;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 15px;
+}
+
+.cliente-logo {
+    padding: 10px;
+    margin-bottom: 35px;
+}
+
+.cliente-logo h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.cliente-logo span {
+    display: block;
+    margin-top: 6px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* NAVEGACION */
+
+.cliente-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cliente-nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.cliente-nav a:hover {
+    background-color: #334155;
+    color: white;
+}
+
+.cliente-nav a.active {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* CERRAR SESION */
+
+.cliente-logout {
+    margin-top: auto;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #dc2626;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cliente-logout:hover {
+    background-color: #b91c1c;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+.cliente-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.cliente-header {
+    min-height: 70px;
+    padding: 15px 30px;
+    background-color: white;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cliente-header h3 {
+    margin: 0;
+}
+
+.cliente-user {
+    color: #475569;
+    font-size: 14px;
+}
+
+.cliente-content {
+    padding: 30px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .cliente-layout {
+        flex-direction: column;
+    }
+
+    .cliente-sidebar {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .cliente-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .cliente-logout {
+        margin-top: 20px;
+    }
+
+    .cliente-header {
+        padding: 15px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .cliente-content {
+        padding: 15px;
+    }
+}
+

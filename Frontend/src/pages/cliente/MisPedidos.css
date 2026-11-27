@@ -1,0 +1,153 @@
+
+/* CONTENEDOR PRINCIPAL */
+.mis-pedidos {
+    width: 100%;
+}
+
+/* ENCABEZADO */
+.mis-pedidos-encabezado {
+    background-color: #eaf3ff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.mis-pedidos-encabezado h1 {
+    color: #1e3a5f;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.mis-pedidos-encabezado p {
+    color: #526579;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* LISTADO DE PEDIDOS */
+.mis-pedidos-listado {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* TARJETA DE CADA PEDIDO */
+.mis-pedidos-tarjeta {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    border-left: 5px solid #2563eb;
+}
+
+/* INFORMACIÓN DEL PEDIDO */
+.mis-pedidos-info h2 {
+    color: #1e3a5f;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.mis-pedidos-info p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+/* TOTAL */
+.mis-pedidos-total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.mis-pedidos-total span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.mis-pedidos-total strong {
+    color: #15803d;
+    font-size: 21px;
+}
+
+/* SIN PEDIDOS */
+.mis-pedidos-vacio {
+    background-color: #ffffff;
+    padding: 40px 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.mis-pedidos-vacio h2 {
+    color: #1e3a5f;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.mis-pedidos-vacio p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* ERROR */
+.mis-pedidos-error {
+    color: #b91c1c;
+    background-color: #fee2e2;
+    padding: 15px;
+    border-radius: 7px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .mis-pedidos-encabezado {
+        padding: 20px;
+    }
+
+    .mis-pedidos-encabezado h1 {
+        font-size: 22px;
+    }
+
+    .mis-pedidos-tarjeta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .mis-pedidos-total {
+        align-items: flex-start;
+        border-top: 1px solid #e2e8f0;
+        padding-top: 15px;
+        width: 100%;
+    }
+}
+
+/* ENLACE VOLVER */
+
+#contenedor-boton {
+    text-align: center;
+    margin: 45px 15px 45px 0px;
+}
+
+.pedido-volver {
+      
+    background-color: #2563eb;
+    color: #ffffff;
+   
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: background-color 0.3s;
+}

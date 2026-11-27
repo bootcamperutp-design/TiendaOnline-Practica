@@ -1,0 +1,222 @@
+
+/* ==========================================
+   CONTENEDOR PRINCIPAL
+========================================== */
+
+.nuevo-producto {
+    width: 100%;
+    padding: 30px;
+}
+
+
+/* ==========================================
+   ENCABEZADO
+========================================== */
+
+.nuevo-producto-encabezado {
+    margin-bottom: 30px;
+}
+
+.nuevo-producto-encabezado h1 {
+    color: #263445;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.nuevo-producto-encabezado p {
+    color: #777;
+    font-size: 16px;
+}
+
+
+/* ==========================================
+   FORMULARIO
+========================================== */
+
+.formulario-producto {
+    max-width: 850px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+}
+
+
+/* ==========================================
+   CAMPOS
+========================================== */
+
+.campo-producto {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.campo-producto label {
+    margin-bottom: 8px;
+    color: #263445;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.campo-producto input,
+.campo-producto textarea,
+.campo-producto select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5dce5;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.campo-producto input:focus,
+.campo-producto textarea:focus,
+.campo-producto select:focus {
+    outline: none;
+    border-color: #2878c7;
+    box-shadow: 0 0 0 2px rgba(40, 120, 199, 0.12);
+}
+
+.campo-producto textarea {
+    resize: vertical;
+}
+
+
+/* ==========================================
+   FILA DE CAMPOS
+========================================== */
+
+.formulario-producto-fila {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* ==========================================
+   IMAGEN
+========================================== */
+
+.campo-producto input[type="file"] {
+    background-color: #f7f9fc;
+    cursor: pointer;
+}
+
+.campo-producto p {
+    color: #198754;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* ==========================================
+   MENSAJE DE ERROR
+========================================== */
+
+.mensaje-error {
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: #fce8e8;
+    color: #b42318;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   ACCIONES
+========================================== */
+
+.acciones-producto {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.acciones-producto button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-cancelar {
+    background-color: #e9edf2;
+    color: #263445;
+}
+
+.btn-cancelar:hover {
+    background-color: #d5dce5;
+}
+
+.btn-guardar {
+    background-color: #198754;
+    color: white;
+}
+
+.btn-guardar:hover {
+    background-color: #146c43;
+}
+
+.btn-guardar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   DISEÑO RESPONSIVE
+========================================== */
+
+@media (max-width: 650px) {
+
+    .nuevo-producto {
+        padding: 15px;
+    }
+
+    .formulario-producto {
+        padding: 20px;
+    }
+
+    .formulario-producto-fila {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .acciones-producto {
+        flex-direction: column;
+    }
+
+    .acciones-producto button {
+        width: 100%;
+    }
+
+}
+
+/* VISTA PREVIA DE IMAGEN */
+
+.vista-previa-producto {
+    margin-top: 15px;
+}
+
+.vista-previa-producto p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.vista-previa-producto img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8px;
+    background-color: white;
+}
+

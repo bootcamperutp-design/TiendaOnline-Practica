@@ -1,0 +1,29 @@
+# PYTHON
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# VARIABLES DE ENTORNO Y SECRETOS
+.env
+.env.*
+!.env.example
+
+# PYTHON TEMPORALES
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# NODE / REACT
+node_modules/
+dist/
+dist-ssr/
+
+# EDITORES
+.vscode/
+.idea/
+
+# SISTEMA OPERATIVO
+.DS_Store
+Thumbs.db

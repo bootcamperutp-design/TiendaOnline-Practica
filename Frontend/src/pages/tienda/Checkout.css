@@ -1,0 +1,155 @@
+/* CONTENEDOR PRINCIPAL */
+
+.checkout {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+}
+
+.checkout h1 {
+    text-align: center;
+    color: #212529;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* SECCIONES */
+
+.checkout section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+}
+
+.checkout section h2 {
+    color: #343a40;
+    font-size: 21px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+/* DATOS DEL CLIENTE */
+
+.checkout section p {
+    color: #495057;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+/* FORMULARIO */
+
+.checkout section div {
+    margin-bottom: 18px;
+}
+
+.checkout label {
+    display: block;
+    color: #343a40;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.checkout input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.checkout input:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+/* RESUMEN DEL PEDIDO */
+
+.checkout article {
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #0d6efd;
+}
+
+.checkout article p {
+    margin: 6px 0;
+}
+
+.checkout section h3 {
+    text-align: right;
+    color: #198754;
+    font-size: 23px;
+    margin-top: 25px;
+}
+
+/* BOTÓN CONFIRMAR */
+
+.checkout button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.checkout button:hover:not(:disabled) {
+    background-color: #157347;
+}
+
+.checkout button:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+}
+
+/* MENSAJE DE ERROR */
+
+.checkout [role="alert"] {
+    padding: 12px;
+    margin-bottom: 18px;
+    color: #842029;
+    background-color: #f8d7da;
+    border: 1px solid #f5c2c7;
+    border-radius: 6px;
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 600px) {
+    .checkout {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    .checkout h1 {
+        font-size: 24px;
+    }
+
+    .checkout section {
+        padding: 18px;
+    }
+
+    .checkout section h2 {
+        font-size: 19px;
+    }
+
+    .checkout section h3 {
+        font-size: 20px;
+    }
+}
+
+
